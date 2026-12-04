@@ -1,0 +1,59 @@
+{
+  "name": "tohid-pourjalali-portfolio",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "playwright test",
+    "test:unit": "tsx --test tests/unit.test.ts",
+    "check": "npm run typecheck && npm run lint && npm run test:unit && npm run build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:security": "tsx --test tests/security.integration.ts",
+    "test:turnstile": "playwright test --config tests/turnstile.config.ts",
+    "contact:check": "tsx scripts/check-contact.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "description": "Professional mechanical engineering portfolio",
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.10",
+    "@radix-ui/react-slot": "^1.5.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "geist": "^1.9.2",
+    "lucide-react": "^1.87.0",
+    "motion": "^14.14.0",
+    "next": "^16.5.0",
+    "nodemailer": "^10.6.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.92.0",
+    "redis": "^6.4.0",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.0",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
