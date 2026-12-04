@@ -8,3 +8,5 @@ test-results/
 *.log
 
 .next-ui-fixture/
+
+docs/
